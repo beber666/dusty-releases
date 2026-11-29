@@ -8,7 +8,9 @@ pkgdesc="Design, prepare and run CNC milling jobs (GRBL, grblHAL, FluidNC, Duet,
 arch=('x86_64' 'aarch64')
 url="https://dusty.websolutis.com/"
 license=('LicenseRef-Dusty')
-depends=('webkit2gtk-4.1' 'gtk3' 'hicolor-icon-theme')
+# Bibliothèques liées directement par dusty-desktop (NEEDED de l'ELF, relevées le 12/11 sur le paquet 1.1.0).
+depends=('webkit2gtk-4.1' 'gtk3' 'libsoup3' 'glib2' 'gdk-pixbuf2' 'cairo' 'dbus' 'gcc-libs' 'glibc'
+         'hicolor-icon-theme')
 provides=('dusty')
 conflicts=('dusty')
 options=('!strip' '!debug')

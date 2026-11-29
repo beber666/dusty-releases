@@ -1,6 +1,7 @@
 # AUR package dusty-bin: on each release, version and checksums of the .deb packages are set in
 # packaging/aur/PKGBUILD, which is pushed to the AUR when the secret AUR_SSH_PRIVATE_KEY exists (key of the AUR
-# account that owns dusty-bin); otherwise the PKGBUILD is only checked and kept as an artifact.
+# account that owns dusty-bin); otherwise it is only kept as an artifact. Before the push, the action builds the
+# package once in its Arch Linux container (test) and writes .SRCINFO; the first push creates dusty-bin on the AUR.
 name: AUR
 
 on:
@@ -44,3 +45,4 @@ jobs:
           commit_email: beber666@users.noreply.github.com
           ssh_private_key: ${{ secrets.AUR_SSH_PRIVATE_KEY }}
           commit_message: "Dusty ${{ github.event.release.tag_name || inputs.tag }}"
+          test: true

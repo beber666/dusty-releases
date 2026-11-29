@@ -108,7 +108,7 @@ jobs:
           Title=Dusty
           Url=$SITE/flatpak/repo/
           Homepage=https://dusty.websolutis.com/
-          Comment=Laser engraving and cutting
+          Comment=CNC milling
           DefaultBranch=stable
           GPGKey=$GPGKEY
           EOF

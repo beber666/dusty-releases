@@ -8,7 +8,9 @@ Website: <https://dusty.websolutis.com/>
 
 This repository only hosts the **Linux packages** of Dusty (its source code is not public):
 
-- **Releases**: `.deb` packages (x86_64 and ARM 64-bit, e.g. Raspberry Pi), AppImage and Flatpak bundles.
+- **Releases**: `.deb` packages (x86_64 and ARM 64-bit, e.g. Raspberry Pi), AppImage and Flatpak bundles. The
+  **AppImage updates itself**: it reads `latest.json` of the latest release and installs a new version only if its
+  signature (Ed25519, minisign format) matches the Dusty update key.
 - **APT repository**: install and updates through `apt` on Debian, Ubuntu, Linux Mint and Raspberry Pi OS:
 
   ```sh
@@ -32,7 +34,8 @@ USB machines: your account must be a member of the `dialout` group
 
 **Dusty** prépare et pilote l'usinage de vos pièces sur une fraiseuse CNC. Ce dépôt n'héberge que les **paquets Linux** de
 Dusty (le code n'est pas public) : paquets `.deb` (x86_64 et ARM 64 bits, Raspberry Pi), AppImage et Flatpak dans les
-« Releases », dépôt APT et dépôt Flatpak (commandes ci-dessus, mises à jour comprises), bientôt le Snap Store et l'AUR.
+« Releases » (l'AppImage se met à jour elle-même, d'après `latest.json`, signature vérifiée), dépôt APT et dépôt Flatpak
+(commandes ci-dessus, mises à jour comprises), bientôt le Snap Store et l'AUR.
 Site : <https://dusty.websolutis.com/fr/>
 
 © 2026 Websolutis. Dusty is free to download and use; redistribution of these packages is allowed unchanged.
