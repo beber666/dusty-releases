@@ -5,19 +5,52 @@ title: Dusty – CNC Milling
 version: '1.1.0'
 summary: Design, prepare the toolpaths and run your CNC
 description: |
-  Dusty prepares and runs the machining of your parts on a CNC router, from the first line to the last chip. Free, with
-  no account, no subscription and no ads.
+  Dusty prepares and runs the machining of your parts on a CNC router: you draw or import shapes, choose the operations and tools, check the 3D preview, then save the G-code or run the machine directly. Free, with no account, no subscription and no ads.
 
-  - Design: shapes, text, node editing, booleans, offsets, arrays, fillets and dogbones
-  - Toolpaths: profile with tabs, pocket and rest machining, V-carving, chamfer, drilling, boring, facing
-  - Tool library and feeds and speeds calculator
-  - Check before you start: 2D and 3D toolpaths, simulated machined part, estimated time and pre-flight check
-  - GRBL, grblHAL and FluidNC over USB or the network; Duet, Smoothieware and Marlin; a catalog of 67 machines
-  - Built-in virtual CNC: try everything without a machine
-  - G-code in 14 flavors, with your own blocks; eight example projects and a built-in user guide
+  DESIGN
+  • Shapes, text in your own fonts and single-line fonts, text on a path
+  • Node editing, booleans, offsets, arrays, fillets, notches and dogbones
+  • Imports SVG, DXF, PDF, AI, EPS and HPGL, and your existing projects; exports SVG, PDF and DXF
+  • Several pages per project, rulers and guides, math in fields
 
-  USB machines: connect the serial access once with `sudo snap connect dusty:raw-usb`, and make sure your account is a
-  member of the dialout group.
+  PREPARE THE TOOLPATHS
+  • Profile with tabs, pocket and rest machining, V-carving, chamfer, dogbone slot, drilling, boring, facing and surfacing
+  • 3D relief: import an STL, OBJ or 3MF model, adjust its depth map, then roughing and finishing
+  • Lead-ins and ramps, start point, machining order, tool changes
+  • Tool library and feeds and speeds calculator (chip load, spindle speed)
+
+  CHECK BEFORE YOU START
+  • Toolpaths in top and 3D views, played back over time
+  • Simulated machined part in 3D
+  • Estimated time, accelerations included
+  • Pre-flight check: machine travel, rapids through the material, work zero, leaving the stock, keep-out zones
+
+  RUN THE MACHINE
+  • GRBL, grblHAL and FluidNC, over USB or the network; Duet, Smoothieware and Marlin
+  • Catalog of 156 commercial machines, including V1 Engineering's MPCNC and LowRider
+  • Homing, jogging, work zero, probing, tool length setter, framing and dry run
+  • Resume an interrupted job, saved positions and macros, console, job log, hour counter and maintenance reminders
+  • Hub mode: the machine connected to this computer shared with the other devices on your local network
+  • STOP always in sight (Ctrl+.), confirmation before every spindle or job start
+  • Built-in virtual CNC: try everything without a machine
+
+  G-CODE
+  • 14 flavors: GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware…
+  • Custom start, end and tool change blocks
+
+  GETTING STARTED
+  • Eight example projects ready to machine on a 3018-type CNC, with step-by-step tutorials
+  • In English, French, Spanish, Italian and German, built-in user guide included (F1 key); "My Machining Is…" troubleshooting assistant
+
+  USB MACHINES
+  Connect the serial access once with `sudo snap connect dusty:raw-usb`, and make sure your account is a member of the dialout group.
+
+  SAFETY
+  A CNC router is a machine tool: Dusty adds many safeguards (confirmations, pre-flight check, controlled stop if the connection is lost), but always keep the machine's emergency stop within reach.
+
+  Your projects stay on your computer. Dusty only sends anonymous usage statistics, which you can turn off in the Help menu.
+
+  Website, manual and support: https://dusty.websolutis.com/
 license: Proprietary
 website: https://dusty.websolutis.com/
 contact: https://dusty.websolutis.com/support/
