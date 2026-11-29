@@ -25,17 +25,19 @@ This repository only hosts the **Linux packages** of Dusty (its source code is n
   flatpak install --user https://beber666.github.io/dusty-releases/flatpak/dusty.flatpakref
   ```
 
-- **Snap Store** and **AUR** (coming soon).
+- **Snap Store**: `sudo snap install dusty` (https://snapcraft.io/dusty), x86_64 and ARM 64-bit.
+- **AUR** (coming soon).
 
 USB machines: your account must be a member of the `dialout` group
-(`sudo usermod -aG dialout $USER`, then log out and back in).
+(`sudo usermod -aG dialout $USER`, then log out and back in); with the Snap, also connect the USB access once:
+`sudo snap connect dusty:raw-usb`.
 
 ---
 
 **Dusty** prépare et pilote l'usinage de vos pièces sur une fraiseuse CNC. Ce dépôt n'héberge que les **paquets Linux** de
 Dusty (le code n'est pas public) : paquets `.deb` (x86_64 et ARM 64 bits, Raspberry Pi), AppImage et Flatpak dans les
 « Releases » (l'AppImage se met à jour elle-même, d'après `latest.json`, signature vérifiée), dépôt APT et dépôt Flatpak
-(commandes ci-dessus, mises à jour comprises), bientôt le Snap Store et l'AUR.
+(commandes ci-dessus, mises à jour comprises), Snap Store, bientôt l'AUR.
 Site : <https://dusty.websolutis.com/fr/>
 
 © 2026 Websolutis. Dusty is free to download and use; redistribution of these packages is allowed unchanged.
