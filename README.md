@@ -26,6 +26,7 @@ This repository only hosts the **Linux packages** of Dusty (its source code is n
   ```
 
 - **Snap Store**: `sudo snap install dusty` (https://snapcraft.io/dusty), x86_64 and ARM 64-bit.
+- **AppImageHub**: https://appimage.github.io/Dusty/ (x86_64).
 - **AUR** (coming soon).
 
 USB machines: your account must be a member of the `dialout` group
