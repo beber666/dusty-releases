@@ -27,7 +27,7 @@ description: |
 
   RUN THE MACHINE
   • GRBL, grblHAL and FluidNC, over USB or the network; Duet, Smoothieware and Marlin
-  • Catalog of 226 commercial machines, including V1 Engineering's MPCNC and LowRider
+  • Catalog of 228 commercial machines, including V1 Engineering's MPCNC and LowRider
   • Homing, jogging, work zero, probing, tool length setter, framing and dry run
   • Resume an interrupted job, saved positions and macros, console, job log, hour counter and maintenance reminders
   • Hub mode: the machine connected to this computer shared with the other devices on your local network
@@ -35,7 +35,7 @@ description: |
   • Built-in virtual CNC: try everything without a machine
 
   G-CODE
-  • 26 flavors: GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware, Eding CNC, PlanetCNC, Estlcam, isel, and for the USB stick RichAuto, NcStudio, Syntec, DDCS, WinCNC, LNC…
+  • 27 flavors: GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware, Eding CNC, PlanetCNC, Estlcam, isel, WinPC-NC, and for the USB stick RichAuto, NcStudio, Syntec, DDCS, WinCNC, LNC…
   • Files for ShopBot (OpenSBP), Roland (RML-1), Shaper Origin (SVG), HPGL routers and woodworking machining centers (DXF with named layers)
   • Custom start, end and tool change blocks
 
