@@ -1,22 +1,5 @@
 Package: dusty
 Architecture: arm64
-Version: 1.2.4
-Priority: optional
-Section: graphics
-Maintainer: websolutis
-Installed-Size: 38440
-Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/d/dusty/Dusty_1.2.4_arm64.deb
-Size: 18069006
-MD5sum: c2cf78645a53d6ad8d1f0a2ba9dd014c
-SHA1: f3aa46b6671fa4a8c81c858d6d2199bec46e2c64
-SHA256: 28a258a72c70171956bcdcb228b0efe50e2cc580e6ac7b38a6b29d5f32d9d83a
-SHA512: edb2d66afadf4615b4b5a626b38b34d0c9ada7d79e9d9983e4d891db905d9eabc7d48c79a9a413c5ec5f54f2e8b1d9fe0a93f7921092a396fe3185652a9dbd78
-Description: Design, prepare and run CNC milling jobs
- Dusty prepares and runs the machining of your parts on a CNC router: design, toolpaths, a 3D preview of the machined part, G-code, and control of GRBL, grblHAL, FluidNC, Duet, Marlin and Smoothieware machines over USB or the network. Free, with no account, no subscription and no ads.
-
-Package: dusty
-Architecture: arm64
 Version: 1.2.5
 Priority: optional
 Section: graphics
@@ -46,6 +29,23 @@ MD5sum: 5182e6cb1016c60448374d45c6853c4d
 SHA1: e5970d4b428f5fb34fda3487f3d26c94d4abbb22
 SHA256: fb42b97c0b9293543b69e813a0933704ee62c6f8322fd4ee9140fca6deb8e9cc
 SHA512: c2a257a5c5158317ec3298f4ce7382dbd8116b5d6fa1f25d278af2a88665e7d1c9d66dd910693b50514af6c6ee79e82125f2ee34ccd71b39b6c1020fab548a28
+Description: Design, prepare and run CNC milling jobs
+ Dusty prepares and runs the machining of your parts on a CNC router: design, toolpaths, a 3D preview of the machined part, G-code, and control of GRBL, grblHAL, FluidNC, Duet, Marlin and Smoothieware machines over USB or the network. Free, with no account, no subscription and no ads.
+
+Package: dusty
+Architecture: arm64
+Version: 1.2.7
+Priority: optional
+Section: graphics
+Maintainer: websolutis
+Installed-Size: 38745
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/d/dusty/Dusty_1.2.7_arm64.deb
+Size: 18258808
+MD5sum: 034a62345471f0823c4077b7f4cf7c97
+SHA1: 041f71242166fc9894b22a3d8ba94f3fc84931aa
+SHA256: 120557661c238d170b3f4b3a423a6109097319e2d09ea9a95d3f0aaa1b67e1a9
+SHA512: b365f5e78967b877d817273f5c43ed40b69cc2fc125d96acb7917e11f191821bc05e64959e684f30ae542aeb47ca507ddcb85fe4ce9f9ae31fce705b84d6f927
 Description: Design, prepare and run CNC milling jobs
  Dusty prepares and runs the machining of your parts on a CNC router: design, toolpaths, a 3D preview of the machined part, G-code, and control of GRBL, grblHAL, FluidNC, Duet, Marlin and Smoothieware machines over USB or the network. Free, with no account, no subscription and no ads.
 
