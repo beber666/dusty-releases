@@ -29,8 +29,11 @@ jobs:
           v="${TAG#v}"
           sed -i -E "s/^version: '.*'/version: '$v'/; s#/download/v[^/]+/Dusty_[^_]+_#/download/v$v/Dusty_${v}_#" snap/snapcraft.yaml
           grep -E "^version|download" snap/snapcraft.yaml
+      # Garde-fou : le 17/12 (1.3.6), la construction amd64 est restée bloquée plus de deux heures à « Installing
+      # build-snaps » dans l'instance LXD ; au-delà de 45 minutes, l'étape échoue et le job peut être relancé seul.
       - uses: snapcore/action-build@v1
         id: build
+        timeout-minutes: 45
       - uses: actions/upload-artifact@v4
         with:
           name: snap-${{ matrix.runner }}
