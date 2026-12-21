@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Thu, 17 Dec 2026 17:21:35 +0000
+Date: Mon, 21 Dec 2026 16:20:03 +0000
 Description: Dusty, CNC milling
 Label: Dusty
 Origin: Websolutis
 Suite: stable
 MD5Sum:
- eaa034c97ca17c7181df913881821f27              177 Release
- 912aff0ae863aa8308035056a65da2a2             2631 main/binary-amd64/Packages
- 3ba964b8a697f0be9ee1fa19418121f5             1019 main/binary-amd64/Packages.gz
- c397caaaadf7cdbd683e2f66af15e017             2631 main/binary-arm64/Packages
- d39d1945f0d3f3cec2df664e501be0ea             1012 main/binary-arm64/Packages.gz
+ 8a2562c0b23745229727c91d179c2826              177 Release
+ 92f8e827b25f6164b647cd4c32d076b4             2631 main/binary-amd64/Packages
+ a437a07e9d2b2e384afebf15ff5d1042             1012 main/binary-amd64/Packages.gz
+ 86619b81773d3b4c5683ea40646d3267             2631 main/binary-arm64/Packages
+ 0d81ab532a814070e4c339f16939034c             1010 main/binary-arm64/Packages.gz
 SHA1:
- a9ffa5b0906daf2190ebdc1e70aa5d0ddb96b314              177 Release
- bb92f2664517909d83a96fb87cedacf5dc62083a             2631 main/binary-amd64/Packages
- 7a895e5dc2d4f4c2fa00b1838b386d4ce20bb637             1019 main/binary-amd64/Packages.gz
- 9a47b37f9ae498d25a1ff703e08b4cb10dd7e613             2631 main/binary-arm64/Packages
- 90d015239c7a861fd0395d370f7866cacc6fea59             1012 main/binary-arm64/Packages.gz
+ aade3fb363889a278114be54e13828b527d34fdf              177 Release
+ 683eaf0b14dd5078cbaaa3dd81ceb0f97029e8ee             2631 main/binary-amd64/Packages
+ f1ccfe3d4d03e76a3403193aafb7f6ccc8a1b390             1012 main/binary-amd64/Packages.gz
+ c4a392ebd7b178e6e6eae2f14c018c2d4390b00b             2631 main/binary-arm64/Packages
+ 54bf74da2d68ebf9ccac7d28fed76dbada4b1468             1010 main/binary-arm64/Packages.gz
 SHA256:
- a4d001d96a40fbc9d60602e0c1bd277388bb823a3a0e77af42ce613b060256ea              177 Release
- 8622a3198ce38244d2bf0797d01310dd4e94c9cb5dea55132c4ed949f60401dc             2631 main/binary-amd64/Packages
- 9a3f53e722526b2259f6412b554bc84f20805b51b053f10a476a95b6e3f69c3c             1019 main/binary-amd64/Packages.gz
- e6aaf6abde9e51db1e2875ce26bf390c13e574487f740e80329ff3dd6610163e             2631 main/binary-arm64/Packages
- e8c2257be2173b9bd53e4b74afc133417f06a1864ad77fbc06a25c96a00056f0             1012 main/binary-arm64/Packages.gz
+ 368ce77e4decf2d5f83ec4ccbc6d9d4bb21477ad4153141b370728e952d5b0f9              177 Release
+ 699edd8c484585266f9c3e9d30ebab9c319338fcac6663afca37503c1fc645ab             2631 main/binary-amd64/Packages
+ 1dbee8ceea11d705de246304b9b2d0b142947f9b2621d1deb94d91529d37736e             1012 main/binary-amd64/Packages.gz
+ 9d8fec3c4ee1c7eeccd6658e516ab6dbbeddd4b97865c0435075a8153d0b3cae             2631 main/binary-arm64/Packages
+ f8cef91d52e5b8350bb0c542cfed8f7551a16a2fec6e7ff049144e4394192fb5             1010 main/binary-arm64/Packages.gz
 SHA512:
- 6e3f6fd925c52afb4d4a7578b98cb633554752b5c6c0a7dc3a94625f91c52842e0e4020c32a75898d54a2afa2160a406b931c7a9c989ab1d5559b30c1a0ae6f4              177 Release
- 706adada041905e2ffafd9f239e2808ef8b951f9937043c7b249112036eed68a5a0f56d5387be5310ccb3d7a006ae0760a4641653fd7dd5b08cf9c10379965d5             2631 main/binary-amd64/Packages
- 8fb80d4a6adb91e2dbd536d0af47a79dc0817cb6dbb76625a6206c1fee0f4f7b38f2104b38eeb63fae3e19beb90448be6d0b758e11f37451c4d0585e2e2262b0             1019 main/binary-amd64/Packages.gz
- 8777c2d33874273fcf788be3a790a97921f4a3c125c922feb774e3b680ade1e9329b7ecfc3e112d0b480d06718b50f3d9a2932b9301c629a94a3417896085855             2631 main/binary-arm64/Packages
- e2ae55a1bab94365134366db5cea1d48197c4cdb90eea0f02a066c26149ddf0d1c8207442200d9fd7b96f4ae7d4f1c8e8398ced9f02cf0dc69441f832c345666             1012 main/binary-arm64/Packages.gz
+ edaf98ec3e31407879353a12bbe6cafea7eff39862d9ea9fbc11fe540f9846d0f4f2bcbe7d0423b20e6da62f2230e8ff45989d7ceb25fd5eb3dc93938b0dadd7              177 Release
+ 7415a17e48832412f3b95fbcfd6f955f87c1942cc0f0b56e6b2a2ba7f33e528adc9cd50b0cc5b85289ec4c3cceb73d18ab12c16acb85a85353cf2a922f517988             2631 main/binary-amd64/Packages
+ 07da3b690cb1351b150419db0c10696007d7947e087821dec75505d5ba2ae740c24b522e35ac8c4c4a765e76ea61de4a2827adfe20fd35b8a3fcce8d4159b854             1012 main/binary-amd64/Packages.gz
+ 7143680be50be97f58634ef64c7f9bdfe5c12a9e02bf9a9ca2b904532f175ca14a6c229368cf20b8cc25c0e4735aa959775c525eaf53219cb929c900085a62cc             2631 main/binary-arm64/Packages
+ 4688cfea7f7abfe00361c1f719d997e81496257c3b2d9f11e6ff394c1c8ce0a8fbb2487712906d7dd3b5cdd83a2d5a13d1ea175c447bcf01f0ec4fdadb1f8c9a             1010 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRk36L4oHQEWC/rhhEPFVm+DQ1eTAUCayQaHwAKCRAPFVm+DQ1e
-TGrhAP9kdP0vmvdjCbqjW4zv4he6bnXjklUtPZThCD9jtBb+lAEA/UYyD2FLJlIE
-7QIW41BHJvmEtFiRabd27n2QtwuN2wg=
-=eoNe
+iHUEARYKAB0WIQRk36L4oHQEWC/rhhEPFVm+DQ1eTAUCaylRswAKCRAPFVm+DQ1e
+TA0OAQD2J5O1CqCRz46XC8Fbmho2eIGPKBmQwzYbaDuesrmPzgD/VL8xTSz/L4+R
+G3CXWntQ6h71R/AM8l1+ABlEyiskmQQ=
+=Wjxc
 -----END PGP SIGNATURE-----
