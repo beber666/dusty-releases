@@ -1,9 +1,9 @@
 # Dusty — Linux packages
 
 **Dusty** prepares and runs the machining of your parts on a CNC router: design, toolpaths (profile, pocket, V-carving,
-drilling…), a 3D preview of the machined part, G-code in 14 flavors, and control of GRBL, grblHAL, FluidNC, Duet, Marlin and
-Smoothieware machines over USB or the network. A built-in virtual CNC lets you try everything without a machine. Free, with
-no account, no subscription and no ads.
+drilling, 3D relief…), a 3D preview of the machined part, G-code in 34 flavors, and control of GRBL, grblHAL, FluidNC, Duet,
+Marlin and Smoothieware machines over USB or the network. A built-in virtual CNC lets you try everything without a machine.
+In English, French, German, Italian, Japanese and Spanish. Free, with no account, no subscription and no ads.
 Website: <https://dusty.websolutis.com/>
 
 This repository only hosts the **Linux packages** of Dusty (its source code is not public):
